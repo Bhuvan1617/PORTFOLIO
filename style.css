@@ -39,6 +39,69 @@ nav a:hover {
     padding: 10px;
     margin-bottom: 16px;
 }
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,220px);
+    gap: 16px;
+}
+
+.cert-grid .card {
+    margin-bottom: 0;
+}
+
+.cert-open {
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    width: 100%;
+}
+
+.cert-open img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.cert-open:hover h3 {
+    text-decoration: underline;
+}
+.cert-dialog {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow: auto;
+}
+
+.cert-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.cert-dialog img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.cert-close {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
 @media (max-width: 600px) {
     body {
         padding: 12px;
